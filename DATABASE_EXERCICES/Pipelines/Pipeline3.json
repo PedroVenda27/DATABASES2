@@ -1,0 +1,26 @@
+{
+  "description": "Calcular média e soma dos scores por restaurante. Desenrolar o array 'grades', agrupar por 'restaurant_id' e computar média (avg_grades) e soma (sum_grades).",
+  "pipeline": [
+    {
+      "$unwind": {
+        "path": "$grades"
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "restaurant_id": "$restaurant_id"
+        },
+        "avg_grades": {
+          "$avg": "$grades.score"
+        },
+        "sum_grades": {
+          "$sum": "$grades.score"
+        },
+        "restaurants": {
+          "$push": "$$ROOT"
+        }
+      }
+    }
+  ]
+}

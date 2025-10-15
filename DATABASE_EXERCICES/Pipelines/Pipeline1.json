@@ -1,0 +1,30 @@
+{
+  "description": "Encontrar todas as \"Bakery\" no borough \"Brooklyn\" que não tenham nenhuma pontuação (score) inferior a 10. Exibir apenas: nome, bairro, tipo de cozinha e avaliações. Ordenar por nome em ordem alfabética decrescente.",
+  "pipeline": [
+    {
+      "$match": {
+        "cuisine": "Bakery",
+        "borough": "Brooklyn",
+        "grades.score": {
+          "$not": {
+            "$lt": 10
+          }
+        }
+      }
+    },
+    {
+      "$project": {
+        "name": 1,
+        "borough": 1,
+        "cuisine": 1,
+        "grades": 1,
+        "_id": 0
+      }
+    },
+    {
+      "$sort": {
+        "name": -1
+      }
+    }
+  ]
+}

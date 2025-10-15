@@ -1,0 +1,33 @@
+
+{
+  "description": "Variante da Pipeline 2: mostrar somente os grupos 'cozinha-bairro' com pelo menos 5 restaurantes. Filtra restaurantes com todas as notas (grades.score) >= 10, agrupa por cozinha e bairro e conta o número de restaurantes por grupo.",
+  "pipeline": [
+    {
+      "$match": {
+        "grades.score": {
+          "$not": {
+            "$lt": 10
+          }
+        }
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "cozinha": "$cuisine",
+          "bairro": "$borough"
+        },
+        "rest_por_cozinha_e_bairro": {
+          "$count": {}
+        }
+      }
+    },
+    {
+      "$match": {
+        "rest_por_cozinha_e_bairro": {
+          "$gte": 5
+        }
+      }
+    }
+  ]
+}

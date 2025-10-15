@@ -1,0 +1,32 @@
+{
+  "description": "Encontrar todos os restaurantes que não tenham nenhuma pontuação (score) inferior a 10. Agrupar por tipo de cozinha e bairro e contar restaurantes por grupo. Exibir apenas 'cuisine' e 'borough' (o campo 'contador' contém a contagem). O estágio $sort estava comentado no original.",
+  "pipeline": [
+    {
+      "$match": {
+        "grades.score": {
+          "$not": {
+            "$lt": 10
+          }
+        }
+      }
+    },
+    {
+      "$group": {
+        "_id": {
+          "cuisine": "$cuisine",
+          "borough": "$borough"
+        },
+        "contador": {
+          "$count": {}
+        }
+      }
+    },
+    {
+      "$project": {
+        "cuisine": 1,
+        "borough": 1,
+        "contador": 1
+      }
+    }
+  ]
+}
