@@ -1,8 +1,8 @@
 # 📊 Bases de Dados 2 — Error Handling, Pipelines, Stored Procedures & Triggers
 
-Este repositório reúne **todo o conteúdo das aulas** e o **projeto final** da unidade curricular **Bases de Dados 2** (2.º ano, UMAIA).
+Este repositório contém todo o Conteudo Dado Nas Aulas Bem como o Projeto final da unidade curricular De Base de Dados 2 do  curso de Informática (2.º ano, UMAIA).
 
-As aulas focaram **SQL** e **MongoDB**, com exploração prática no **MongoDB Compass**.
+Neste caso Todas as aulas foram dadas em SQL com recurso a ferramenta MongoDBCompass
 
 ---
 
@@ -33,11 +33,11 @@ As aulas focaram **SQL** e **MongoDB**, com exploração prática no **MongoDB C
 
 ## 🧩 Projeto Final — Editora Internacional (MongoDB Compass)
 
-Projeto de grupo que **modela e consulta** a operação de uma **editora de livros internacional**:  
-registo de livros, autores, traduções e edições; países de publicação/venda; custos e vendas.  
-Implementado e explorado em **MongoDB Compass**.
+Como Projeto Final da Disciplina foi desenvolvido Projeto de grupo que modela e consulta a operação de uma editora de livros internacional: registo de livros, autores, traduções e edições, com países de publicação/venda, custos e vendas, implementado e explorado em MongoDB Compass
 
 ### 🎯 Objetivos (5 Pipelines)
+
+Este tinha como Objetivos Realizar 5 Pipelines sendo elas:
 
 - **Q1 – Por autor**  
   Nome, idade, anos de escrita, **total de livros vendidos**.
@@ -57,51 +57,51 @@ Implementado e explorado em **MongoDB Compass**.
 
 > Abaixo estão **excertos/prints** (carregamento preguiçoso) — clique para abrir.
 
-- [Coleção Livros](./DATABASE_PROJECT/Livros.json)  
-  <details><summary>ver screenshot</summary>
-  <img width="420" loading="lazy" alt="Livros" src="https://github.com/user-attachments/assets/b09cea32-6c0e-4187-86e4-02d23cf64210" />
-  </details>
+  > #### [CODIGO - ColeçãoLivros](./DATABASE_PROJECT/Livros.json)  
+> <a href="./DATABASE_PROJECT/Livros.json">
+>   <img width="420" loading="lazy" alt="Coleção Livros" src="https://github.com/user-attachments/assets/b09cea32-6c0e-4187-86e4-02d23cf64210" />
+> </a>
 
-- [Coleção Autores](./DATABASE_PROJECT/Autores.json)  
-  <details><summary>ver screenshot</summary>
-  <img width="420" loading="lazy" alt="Autores" src="https://github.com/user-attachments/assets/bf8e6040-34f8-4ecf-a41e-f2c8a25784e5" />
-  </details>
+> #### [CODIGO -ColeçãoAutores /Autores.json](./DATABASE_PROJECT/Autores.json)  
+> <a href="./DATABASE_PROJECT/Autores.json">
+>   <img width="420" loading="lazy" alt="Coleção Autores" src="https://github.com/user-attachments/assets/bf8e6040-34f8-4ecf-a41e-f2c8a25784e5" />
+> </a>
 
-- [Query1](./DATABASE_PROJECT/Query1)  
-  <details><summary>ver screenshot</summary>
-  <img width="420" loading="lazy" alt="Query1" src="https://github.com/user-attachments/assets/9d22f0a9-57b7-48fb-abc7-ef7929319f4e" />
-  </details>
+> #### [CODIGO - Query1](./DATABASE_PROJECT/Query1)  
+> <a href="./DATABASE_PROJECT/Query1">
+>   <img width="420" loading="lazy" alt="Query 1" src="https://github.com/user-attachments/assets/9d22f0a9-57b7-48fb-abc7-ef7929319f4e" />
+> </a>
 
-- [Query2](./DATABASE_PROJECT/Query2)  
-  <details><summary>ver screenshot</summary>
-  <img width="420" loading="lazy" alt="Query2" src="https://github.com/user-attachments/assets/8be94769-91b8-4f99-9301-e27087b67ca1" />
-  </details>
+> #### [CODIGO - Query2](./DATABASE_PROJECT/Query2)  
+> <a href="./DATABASE_PROJECT/Query2">
+>   <img width="420" loading="lazy" alt="Query 2" src="https://github.com/user-attachments/assets/8be94769-91b8-4f99-9301-e27087b67ca1" />
+> </a>
 
-- [Query3](./DATABASE_PROJECT/Query3)  
-  <details><summary>ver screenshot</summary>
-  <img width="420" loading="lazy" alt="Query3" src="https://github.com/user-attachments/assets/5d54519b-e4d3-41ac-91c7-6f81372928fd" />
-  </details>
+> #### [QCODIGO - Query3](./DATABASE_PROJECT/Query3)  
+> <a href="./DATABASE_PROJECT/Query3">
+>   <img width="420" loading="lazy" alt="Query 3" src="https://github.com/user-attachments/assets/5d54519b-e4d3-41ac-91c7-6f81372928fd" />
+> </a>
 
-- [Query4](./DATABASE_PROJECT/Query4)  
-  <details><summary>ver screenshot</summary>
-  <img width="420" loading="lazy" alt="Query4" src="https://github.com/user-attachments/assets/6c57e719-6e7d-494e-9fea-3651b1b9d58f" />
-  </details>
+> #### [CODIGO - Query4](./DATABASE_PROJECT/Query4)  
+> <a href="./DATABASE_PROJECT/Query4">
+>   <img width="420" loading="lazy" alt="Query 4" src="https://github.com/user-attachments/assets/6c57e719-6e7d-494e-9fea-3651b1b9d58f" />
+> </a>
 
-- [Query5](./DATABASE_PROJECT/Query5)  
-  <details><summary>ver screenshot</summary>
-  <img width="420" loading="lazy" alt="Query5" src="https://github.com/user-attachments/assets/c94594ce-9b45-4024-bfc4-d60e2a304ad7" />
-  </details>
+> #### [CODIGO - Query5](./DATABASE_PROJECT/Query5)  
+> <a href="./DATABASE_PROJECT/Query5">
+>   <img width="420" loading="lazy" alt="Query 5" src="https://github.com/user-attachments/assets/c94594ce-9b45-4024-bfc4-d60e2a304ad7" />
+> </a>
 
 --- 
 ## 🛠️ Tecnologias Utilizadas
 
-- **MongoDB Compass** – UI para consultas e agregações em MongoDB  
-  👉 https://www.mongodb.com/products/tools/compass
+- [**MongoDB Compass**](https://www.mongodb.com/products/tools/compass) – UI para consultas e agregações em MongoDB
 - **SQL / T-SQL** – Transações, SPs, triggers e tratamento de erros
 
 ---
 
 ## 👤 Autor
 
-Repositório individual desenvolvido por **Pedro Venda**  
-GitHub: https://github.com/PedroVenda27
+Repositório individual desenvolvido por [**Pedro Venda**](https://github.com/PedroVenda27)
+
+
